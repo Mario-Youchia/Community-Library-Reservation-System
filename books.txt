@@ -1,0 +1,24 @@
+101 "The Great Gatsby" "F. Scott Fitzgerald" Fiction Available
+102 "1984" "George Orwell" Fiction Available
+103 "A Brief History of Time" "Stephen Hawking" Science Available
+104 "To Kill a Mockingbird" "Harper Lee" Fiction Available
+105 "The Lean Startup" "Eric Ries" Business Available
+106 "Sapiens" "Yuval Noah Harari" History Available
+107 "The Catcher in the Rye" "J.D. Salinger" Fiction Available
+108 "Thinking, Fast and Slow" "Daniel Kahneman" Psychology Available
+109 "The Alchemist" "Paulo Coelho" Fiction Available
+110 "Clean Code" "Robert C. Martin" Programming Available
+111 "The Selfish Gene" "Richard Dawkins" Science Available
+112 "Zero to One" "Peter Thiel" Business Available
+113 "Brave New World" "Aldous Huxley" Fiction Available
+114 "Educated" "Tara Westover" Memoir Available
+115 "The Power of Habit" "Charles Duhigg" Psychology Available
+116 "The Art of War" "Sun Tzu" Philosophy Available
+117 "The Hobbit" "J.R.R. Tolkien" Fantasy Available
+118 "Freakonomics" "Steven D. Levitt" Economics Available
+119 "The Design of Everyday Things" "Don Norman" Design Available
+120 "The Road" "Cormac McCarthy" Fiction Available
+122 "Crime and Punishment" "Fyodor Dostoevsky" Fiction Available
+123 "The Pragmatic Programmer" "Andrew Hunt" Programming Available
+124 "Guns, Germs, and Steel" "Jared Diamond" History Available
+125 "Man's Search for Meaning" "Viktor E. Frankl" Psychology Available
