@@ -1,6 +1,6 @@
 # Community Library Reservation System
 
-A small Python console application for viewing books, reserving available titles, canceling reservations, and checking reservations by email.
+A Python console application for viewing books, reserving available titles, canceling reservations, and checking reservations by email.
 
 ## Run
 
